@@ -27,49 +27,61 @@
 
 **Frontend**
 <p>
-  <img src="https://skillicons.dev/icons?i=react,nextjs,angular,ts,js,html,css" alt="Frontend" />
-  <br/>
-  <img src="https://img.shields.io/badge/TanStack%20Query-FF4154?style=flat&logo=reactquery&logoColor=white" />
-  <img src="https://img.shields.io/badge/Ant%20Design-0170FE?style=flat&logo=antdesign&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=react" width="48" height="48" alt="React" title="React" />
+  <img src="https://skillicons.dev/icons?i=nextjs" width="48" height="48" alt="Next.js (SSR)" title="Next.js (SSR)" />
+  <img src="https://skillicons.dev/icons?i=angular" width="48" height="48" alt="Angular" title="Angular" />
+  <img src="https://skillicons.dev/icons?i=ts" width="48" height="48" alt="TypeScript" title="TypeScript" />
+  <img src="https://skillicons.dev/icons?i=js" width="48" height="48" alt="JavaScript" title="JavaScript" />
+  <img src="https://skillicons.dev/icons?i=html" width="48" height="48" alt="HTML5" title="HTML5" />
+  <img src="https://skillicons.dev/icons?i=css" width="48" height="48" alt="CSS3" title="CSS3" />
+  <img src="https://cdn.simpleicons.org/reactquery" width="48" height="48" alt="TanStack Query" title="TanStack Query" />
+  <img src="https://cdn.simpleicons.org/antdesign" width="48" height="48" alt="Ant Design" title="Ant Design" />
 </p>
 
 **Backend**
 <p>
-  <img src="https://skillicons.dev/icons?i=java,cs,dotnet,python,django,nodejs" alt="Backend" />
-  <br/>
-  <img src="https://img.shields.io/badge/REST%20API-02569B?style=flat&logo=fastapi&logoColor=white" />
-  <img src="https://img.shields.io/badge/Payload%20CMS-000000?style=flat&logo=payloadcms&logoColor=white" />
-  <img src="https://img.shields.io/badge/Directus-263238?style=flat&logo=directus&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=java" width="48" height="48" alt="Java" title="Java" />
+  <img src="https://skillicons.dev/icons?i=cs" width="48" height="48" alt="C#" title="C#" />
+  <img src="https://skillicons.dev/icons?i=dotnet" width="48" height="48" alt="ASP.NET Core" title="ASP.NET Core" />
+  <img src="https://skillicons.dev/icons?i=python" width="48" height="48" alt="Python" title="Python" />
+  <img src="https://skillicons.dev/icons?i=django" width="48" height="48" alt="Django" title="Django" />
+  <img src="https://skillicons.dev/icons?i=nodejs" width="48" height="48" alt="Node.js" title="Node.js" />
+  <img src="https://cdn.simpleicons.org/payloadcms/white" width="48" height="48" alt="Payload CMS" title="Payload CMS" />
+  <img src="https://cdn.simpleicons.org/directus/white" width="48" height="48" alt="Directus" title="Directus" />
 </p>
 
 **Database**
 <p>
-  <img src="https://skillicons.dev/icons?i=postgres,mysql" alt="Database" />
-  <br/>
-  <img src="https://img.shields.io/badge/SQL%20Server-CC2927?style=flat&logo=microsoftsqlserver&logoColor=white" />
-  <img src="https://img.shields.io/badge/Oracle-F80000?style=flat&logo=oracle&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=postgres" width="48" height="48" alt="PostgreSQL" title="PostgreSQL" />
+  <img src="https://skillicons.dev/icons?i=mysql" width="48" height="48" alt="MySQL" title="MySQL" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/microsoftsqlserver/microsoftsqlserver-original.svg" width="48" height="48" alt="Microsoft SQL Server" title="Microsoft SQL Server" />
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/oracle/oracle-original.svg" width="48" height="48" alt="Oracle" title="Oracle" />
 </p>
 
-**DevOps & Tools**
+**DevOps &amp; Tools**
 <p>
-  <img src="https://skillicons.dev/icons?i=docker,nginx,linux,git,github,gitlab,aws,firebase" alt="DevOps" />
-  <br/>
-  <img src="https://img.shields.io/badge/Coolify-6B16ED?style=flat&logo=coolify&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=docker" width="48" height="48" alt="Docker" title="Docker" />
+  <img src="https://skillicons.dev/icons?i=nginx" width="48" height="48" alt="Nginx" title="Nginx" />
+  <img src="https://skillicons.dev/icons?i=linux" width="48" height="48" alt="Linux" title="Linux" />
+  <img src="https://skillicons.dev/icons?i=git" width="48" height="48" alt="Git" title="Git" />
+  <img src="https://skillicons.dev/icons?i=github" width="48" height="48" alt="GitHub" title="GitHub" />
+  <img src="https://skillicons.dev/icons?i=gitlab" width="48" height="48" alt="GitLab" title="GitLab" />
+  <img src="https://skillicons.dev/icons?i=aws" width="48" height="48" alt="Amazon AWS" title="Amazon AWS" />
+  <img src="https://skillicons.dev/icons?i=firebase" width="48" height="48" alt="Firebase" title="Firebase" />
+  <img src="https://cdn.simpleicons.org/coolify" width="48" height="48" alt="Coolify" title="Coolify" />
 </p>
 
 **Testing**
 <p>
-  <img src="https://skillicons.dev/icons?i=vitest" alt="Testing" />
-  <br/>
-  <img src="https://img.shields.io/badge/Testing%20Library-E33332?style=flat&logo=testinglibrary&logoColor=white" />
+  <img src="https://skillicons.dev/icons?i=vitest" width="48" height="48" alt="Vitest" title="Vitest" />
+  <img src="https://cdn.simpleicons.org/testinglibrary" width="48" height="48" alt="Testing Library" title="Testing Library" />
 </p>
 
 **AI-assisted Development**
 <p>
-  <img src="https://img.shields.io/badge/Claude-D97757?style=flat&logo=claude&logoColor=white" />
-  <img src="https://img.shields.io/badge/ChatGPT-74AA9C?style=flat&logo=openai&logoColor=white" />
-  <img src="https://img.shields.io/badge/Gemini-8E75B2?style=flat&logo=googlegemini&logoColor=white" />
-  <img src="https://img.shields.io/badge/AI%20Coding%20Agents-555555?style=flat&logo=githubcopilot&logoColor=white" />
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/claude-color.png" width="48" height="48" alt="Claude" title="Claude" />
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/openai.png" width="48" height="48" alt="ChatGPT" title="ChatGPT" />
+  <img src="https://unpkg.com/@lobehub/icons-static-png@latest/dark/gemini-color.png" width="48" height="48" alt="Gemini" title="Gemini" />
 </p>
 
 <details>
